@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Delivery_Price">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_Menu" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="DeliveryType" TYPE="INT"></Field>
+  <Field Name="PRICE" TYPE="FLOAT"></Field>
+</Table>

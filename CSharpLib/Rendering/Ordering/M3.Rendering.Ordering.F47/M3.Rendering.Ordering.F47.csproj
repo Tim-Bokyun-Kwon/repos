@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DF9A4717-8573-4AC5-B766-09CE509EC937}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>M3.Rendering.Ordering</RootNamespace>
+    <AssemblyName>M3.Rendering.Ordering.F47</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\..\..\M3POS\Dlls\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\..\..\M3POS\Dlls\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="M3.CashDrawer.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.CashDrawer.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.CreditCardTerminal.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.CreditCardTerminal.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.App.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.App.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.App.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.Entity.App.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.Entity.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Fields.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.Fields.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Harness.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.Harness.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Delivery.Base.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Delivery.Base.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Excel.NPOI.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Excel.NPOI.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.IpManager.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.IpManager.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.ManagementPanel.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.ManagementPanel.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Ordering.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Ordering.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Payroll.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Payroll.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Printing.Receipt.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Printing.Receipt.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Rendering.Settings.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Rendering.Settings.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Rendering.StoreCredit.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Rendering.StoreCredit.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Rendering.Tools.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Rendering.Tools.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.SMS.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.SMS.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Twilio, Version=5.61.1.0, Culture=neutral, PublicKeyToken=null" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="Zen.Barcode.Core, Version=3.1.0.0, Culture=neutral, PublicKeyToken=b5ae55aa76d2d9de, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\Zen.Barcode.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLP_SaveSalesFile.cs" />
+    <Compile Include="CreditCardTransaction.cs" />
+    <Compile Include="Dashboard.cs" />
+    <Compile Include="DBL_SalesSummary.cs" />
+    <Compile Include="DeliveryRegisterKeypad.cs" />
+    <Compile Include="Dsh_Schedule.cs" />
+    <Compile Include="MainWindow.cs" />
+    <Compile Include="OD_Menu.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RD_Ordering.cs" />
+    <Compile Include="SalesControl.cs" />
+    <Compile Include="SalesSummary.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

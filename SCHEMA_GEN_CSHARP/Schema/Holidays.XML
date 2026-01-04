@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Holidays" ThemeId="100">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_Store" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+</Table>

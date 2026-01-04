@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Scheduled_OrderDetails">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE" UNIQUE=""></Field>
+  <Field Name="ID_ORDER" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="STATUS" TYPE="INT"></Field>
+  <Field Name="DATE_ISSUED" TYPE="DATETIME"></Field>
+  <Field Name="TARGET_DATE" TYPE="DATETIME"></Field>
+  <Field Name="MINS_ALRERT_BEFORE" TYPE="INT"></Field>
+  <Field Name="ID" TYPE="INT"></Field>
+</Table>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>M3.Dal.Entity</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>D:\Dlls\</OutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>D:\Dlls\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="M3.Dal.Fields.S20">
+      <HintPath>D:\Dlls\netstandard2.0\M3.Dal.Fields.S20.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

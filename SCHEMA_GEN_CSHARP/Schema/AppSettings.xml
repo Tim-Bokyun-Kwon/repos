@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="AppSettings">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="NAME" TYPE="VARCHAR" IsVisible="true"></Field>
+  <Field Name="SettingValue" TYPE="VARCHAR" IsVisible="true"></Field>
+</Table>

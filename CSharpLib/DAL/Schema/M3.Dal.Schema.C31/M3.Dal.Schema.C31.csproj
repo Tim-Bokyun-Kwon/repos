@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31</OutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Code\DBSchemaChecker.cs" Link="DBSchemaChecker.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Entity\App\M3.Dal.Entity.App.C31\M3.Dal.Entity.App.C31.csproj" />
+    <ProjectReference Include="..\..\Entity\M3.Dal.Entity.C31\M3.Dal.Entity.C31.csproj" />
+    <ProjectReference Include="..\..\Harness\M3.Dal.Harness.C31\M3.Dal.Harness.C31.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Employees">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="NAME" TYPE="VARCHAR" ParentFieldName="true"></Field>
+  <Field Name="SIN" TYPE="VARCHAR"></Field>
+  <Field Name="CONTACT" TYPE="VARCHAR"></Field>
+  <Field Name="EmailAddress" TYPE="VARCHAR"></Field>
+  <Field Name="ADDRESS" TYPE="VARCHAR"></Field>
+  <Field Name="TIP_RATE" TYPE="FLOAT"></Field>
+  <Field Name="HOUR_RATE" TYPE="FLOAT"></Field>
+  <Field Name="IsActive" TYPE="BOOL"></Field>
+</Table>

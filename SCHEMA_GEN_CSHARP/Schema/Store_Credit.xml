@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Store_Credit">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_USER" TYPE="INT" ParentTableName="Users" ParentValueColumn="CONTACT"></Field>
+  <Field Name="ID_OrderDetails" TYPE="INT" ParentTableName="OrderDetails"></Field>
+  <Field Name="ID_Store" TYPE="INT" ParentTableName="Store"></Field>
+  <Field Name="ID_RESTRICTION" TYPE="INT"></Field>
+  <Field Name="AMOUNT" TYPE="FLOAT"></Field>
+  <Field Name="ISSUE_DATE" TYPE="DATETIME"></Field>
+  <Field Name="EXPIRY_DATE" TYPE="DATETIME"></Field>
+  <Field Name="Comments" TYPE="VARCHAR"></Field>
+</Table>

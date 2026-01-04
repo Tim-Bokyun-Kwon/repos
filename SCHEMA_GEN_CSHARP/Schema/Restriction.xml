@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Restriction">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_TYPE" TYPE="INT"></Field>
+  <Field Name="MIN_AMOUNT" TYPE="FLOAT"></Field>
+  <Field Name="ID_EMPLOYEE" TYPE="INT"></Field>
+  <Field Name="NOTE" TYPE="VARCHAR"></Field>
+</Table>

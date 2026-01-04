@@ -1,0 +1,64 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>M3.Rendering.Tools</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\Authorization_Keypad.cs">
+      <Link>Authorization_Keypad.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\BTN_Entity.cs">
+      <Link>BTN_Entity.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\BTN_EntityRemove.cs">
+      <Link>BTN_EntityRemove.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\GenCalcKeyPad.cs">
+      <Link>GenCalcKeyPad.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Gen_Border.cs">
+      <Link>Gen_Border.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Gen_Grid.cs">
+      <Link>Gen_Grid.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Grid_Entity.cs">
+      <Link>Grid_Entity.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\KeyPadFrame.cs">
+      <Link>KeyPadFrame.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\MessageboxManager.cs">
+      <Link>MessageboxManager.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\UserRegisterLookupPanel.cs">
+      <Link>UserRegisterLookupPanel.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\YN_Confirmation.cs">
+      <Link>YN_Confirmation.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Extended.Wpf.Toolkit" Version="4.6.1" />
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Twilio" Version="7.2.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\API\Client\M3.WebApiClient.N8\M3.WebApiClient.N8.csproj" />
+    <ProjectReference Include="..\..\..\CreditCardTerminal\M3.CreditCardTerminal.N8\M3.CreditCardTerminal.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\..\..\SMS\M3.SMS.N8\M3.SMS.N8.csproj" />
+    <ProjectReference Include="..\..\..\Users\M3.Users.N8\M3.Users.N8.csproj" />
+  </ItemGroup>
+</Project>

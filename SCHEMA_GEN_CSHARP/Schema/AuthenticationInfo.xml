@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="AuthenticationInfo" ThemeId="200">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_Users" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="PW" TYPE="VARCHAR"></Field>
+  <Field Name="IsEmailVerified" TYPE="BOOL"></Field>
+  <Field Name="IsContactNumberVerified" TYPE="BOOL"></Field>
+</Table>

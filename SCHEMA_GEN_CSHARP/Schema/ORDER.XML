@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="OrderDetails" ThemeId="100">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_ORDER_TYPE" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="ID" TYPE="INT"></Field>
+  <Field Name="AMOUNT" TYPE="FLOAT"></Field>
+  <Field Name="TAX" TYPE="FLOAT"></Field>
+  <Field Name="ID_TIP" TYPE="INT"></Field>
+  <Field Name="TOTAL_AMOUNT" TYPE="FLOAT"></Field>
+  <Field Name="STATUS" TYPE="INT"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+  <Field Name="ID_USER" TYPE="INT"></Field>
+  <Field Name="IsMessageSentOut" TYPE="BOOL"></Field>
+  <Field Name="DELIVERY_ID" TYPE="VARCHAR"></Field>
+  <Field Name="DELIVERY_TYPE" TYPE="INT"></Field>
+</Table>

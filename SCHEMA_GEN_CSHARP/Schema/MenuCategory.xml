@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="MenuCategory">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="CAT_ID" TYPE="INT"></Field>
+  <Field Name="CAT_DESC" TYPE="VARCHAR"></Field>
+</Table>

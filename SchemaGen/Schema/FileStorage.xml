@@ -1,0 +1,5 @@
+﻿<Table Name="FileStorage">
+  <Field Name="FILE_ID" Type="INT" NULLABLE="FALSE"></Field>
+  <Field Name="FILE_NAME" Type="VARCHAR"></Field>
+  <Field Name="FILE_SOURCE" Type="IMAGE"></Field>
+</Table>

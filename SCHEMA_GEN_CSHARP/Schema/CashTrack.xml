@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="CashTrack">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="START_CASH" TYPE="FLOAT"></Field>
+  <Field Name="END_CASH" TYPE="FLOAT"></Field>
+  <Field Name="STARTDATE" TYPE="DATETIME"></Field>
+</Table>

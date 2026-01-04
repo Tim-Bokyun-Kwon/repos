@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>M3.Payroll.N8</AssemblyName>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+    <RootNamespace>M3.Payroll</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Code\CEFAppConfig.cs" Link="CEFAppConfig.cs" />
+    <Compile Include="..\..\Code\DownloadHandler.cs" Link="DownloadHandler.cs" />
+    <Compile Include="..\..\Code\PayrollInfo.cs" Link="PayrollInfo.cs" />
+    <Compile Include="..\..\Code\PayrollManager.cs" Link="PayrollManager.cs" />
+    <Compile Include="..\..\Code\ScriptGenerator.cs" Link="ScriptGenerator.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CefSharp.Common.NETCore" Version="127.3.50" />
+    <PackageReference Include="CefSharp.OffScreen.NETCore" Version="127.3.50" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+  </ItemGroup>
+
+</Project>

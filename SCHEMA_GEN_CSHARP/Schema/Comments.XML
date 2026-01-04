@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Comments">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_ENTITY" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="ThemeId" TYPE="INT" ></Field>
+  <Field Name="MESSAGE" TYPE="VARCHAR"></Field>
+</Table>

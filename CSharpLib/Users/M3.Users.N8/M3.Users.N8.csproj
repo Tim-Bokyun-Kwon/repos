@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>M3.Users</RootNamespace>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Code\UserManager.cs" Link="UserManager.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\..\EncryptionHelper\M3.EncryptionHelper.N8\M3.EncryptionHelper.N8.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="M3.Dal.Entity.App.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.App.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Fields.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Fields.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Harness.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Harness.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.EncryptionHelper.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.EncryptionHelper.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

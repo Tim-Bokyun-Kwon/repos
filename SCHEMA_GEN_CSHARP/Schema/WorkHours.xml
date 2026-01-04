@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="WorkHours">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_EMPLOYEES" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="START_TIME" TYPE="DATETIME"></Field>
+  <Field Name="END_TIME" TYPE="DATETIME"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+</Table>

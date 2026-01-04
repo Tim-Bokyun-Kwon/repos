@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Ref_UserGroup">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="GroupId" TYPE="INT"></Field>
+  <Field Name="GroupName" TYPE="VARCHAR"></Field>
+  <Field Name="DESCRIPTION" TYPE="VARCHAR"></Field>
+</Table>

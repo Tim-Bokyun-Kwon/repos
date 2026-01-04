@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Tips">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_ORDER" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="ID_PAYMENT" TYPE="INT"></Field>
+  <Field Name="AMOUNT" TYPE="FLOAT"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+</Table>

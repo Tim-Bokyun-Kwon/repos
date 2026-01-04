@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>M3.Delivery.Uber</RootNamespace>
+    <AssemblyName>M3.Delivery.Uber.F47</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <AssemblyTitle>M3.Uber.F47</AssemblyTitle>
+    <Product>M3.Uber.F47</Product>
+    <Copyright>Copyright ©  2021</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\Delivery_Uber.cs">
+      <Link>Delivery_Uber.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="M3.Delivery.Base.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Delivery.Base.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

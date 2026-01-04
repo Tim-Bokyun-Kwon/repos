@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="IpManager">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="Address" TYPE="VARCHAR"></Field>
+  <Field Name="DATE_Created" TYPE="DATETIME"></Field>
+</Table>

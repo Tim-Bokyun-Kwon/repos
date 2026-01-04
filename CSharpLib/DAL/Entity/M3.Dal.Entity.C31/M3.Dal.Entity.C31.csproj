@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>M3.Dal.Entity</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31\</OutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Code\Const_Order_Type.cs" Link="Const_Order_Type.cs" />
+    <Compile Include="..\Code\DalConst.cs" Link="DalConst.cs" />
+    <Compile Include="..\Code\DalEntity.cs" Link="DalEntity.cs" />
+    <Compile Include="..\Code\Ref_Deliverty_Type.cs" Link="Ref_Deliverty_Type.cs" />
+    <Compile Include="..\Code\Ref_Menu_Type.cs" Link="Ref_Menu_Type.cs" />
+    <Compile Include="..\Code\Ref_Order_Status.cs" Link="Ref_Order_Status.cs" />
+    <Compile Include="..\Code\Ref_Payment_Type.cs" Link="Ref_Payment_Type.cs" />
+    <Compile Include="..\Code\Ref_Restriction_Type.cs" Link="Ref_Restriction_Type.cs" />
+    <Compile Include="..\Code\Ref_Transaction_Type.cs" Link="Ref_Transaction_Type.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Fields\M3.Dal.Fields.C31\M3.Dal.Fields.C31.csproj" />
+  </ItemGroup>
+
+</Project>

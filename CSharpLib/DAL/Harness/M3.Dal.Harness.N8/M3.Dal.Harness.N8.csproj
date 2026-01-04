@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>M3.Dal.Harness</RootNamespace>
+    <AssemblyName>M3.Dal.Harness.N8</AssemblyName>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Entity\Code\DAL_EN_DBRecords.cs" Link="DAL_EN_DBRecords.cs" />
+    <Compile Include="..\..\Entity\Code\DAL_EN_ErrorLog.cs" Link="DAL_EN_ErrorLog.cs" />
+    <Compile Include="..\Code\DalAccessor.cs" Link="DalAccessor.cs" />
+    <Compile Include="..\Code\DalHarness.cs" Link="DalHarness.cs" />
+    <Compile Include="..\Code\DalHarnessExtension.cs" Link="DalHarnessExtension.cs" />
+    <Compile Include="..\Code\DBBackupQuery.cs" Link="DBBackupQuery.cs" />
+    <Compile Include="..\Code\ErrorLog.cs" Link="ErrorLog.cs" />
+    <Compile Include="..\Code\FieldOperator.cs" Link="FieldOperator.cs" />
+    <Compile Include="..\Code\FilterOption.cs" Link="FilterOption.cs" />
+    <Compile Include="..\Code\SQL_Query_Generator.cs" Link="SQL_Query_Generator.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,87 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>M3.Printing.Receipt</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="M3.Dal.App.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.App.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.App.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.App.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Fields.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Fields.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Harness.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Harness.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Delivery.Base.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Delivery.Base.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.StoreCredit.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.StoreCredit.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\DetectingPrinters.cs">
+      <Link>DetectingPrinters.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Printer_Factory.cs">
+      <Link>Printer_Factory.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\PrintInfo.cs">
+      <Link>PrintInfo.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Printing_Receipt.cs">
+      <Link>Printing_Receipt.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Printing_ReceiptManagerment.cs">
+      <Link>Printing_ReceiptManagerment.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Print_BarCode.cs">
+      <Link>Print_BarCode.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Print_Items.cs">
+      <Link>Print_Items.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Print_Orders_for_Cook.cs">
+      <Link>Print_Orders_for_Cook.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Print_SalesSummary.cs">
+      <Link>Print_SalesSummary.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Process_Printing.cs">
+      <Link>Process_Printing.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.8" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\M3.Dal.App.N8\M3.Dal.App.N8.csproj" />
+    <ProjectReference Include="..\..\Delivery\M3.Delivery.Base.N8\M3.Delivery.Base.N8.csproj" />
+    <ProjectReference Include="..\..\StoreCredit\M3.StoreCredit.N8\M3.StoreCredit.N8.csproj" />
+  </ItemGroup>
+</Project>

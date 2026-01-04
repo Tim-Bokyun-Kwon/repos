@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>M3.CreditCard.Terminal</RootNamespace>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Code\TerminalManagement.cs" Link="TerminalManagement.cs" />
+    <Compile Include="..\Code\TerminalPaymentInfo.cs" Link="TerminalPaymentInfo.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Square" Version="38.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="M3.Dal.Harness.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Harness.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

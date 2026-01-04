@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>M3.StoreCredit</RootNamespace>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Code\StoreCreditManager.cs" Link="StoreCreditManager.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+  </ItemGroup>
+
+</Project>

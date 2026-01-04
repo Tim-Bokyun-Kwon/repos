@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="StoreHours" ThemeId="100">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_Store" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="DayOfWeek" TYPE="INT"></Field>
+  <Field Name="OpenTime" TYPE="DATETIME"></Field>
+  <Field Name="CloseTime" TYPE="DATETIME"></Field>
+</Table>

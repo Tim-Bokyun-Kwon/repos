@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Menu">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="NAME" TYPE="VARCHAR" IsVisible="true"></Field>
+  <Field Name="PRICE" TYPE="FLOAT" IsVisible="true"></Field>
+  <Field Name="IMAGE_ID" TYPE="INT"></Field>
+  <Field Name="DESCRIPTION" TYPE="VARCHAR" IsVisible="true"></Field>
+  <Field Name="ID_CAT" TYPE="INT"></Field>
+  <Field Name="IsActive" TYPE="BOOL" IsVisible="true"></Field>
+  <Field Name="IsSoldOut" TYPE="BOOL" IsVisible="true"></Field>
+  <Field Name="ID_Store" TYPE="INT"></Field>
+</Table>

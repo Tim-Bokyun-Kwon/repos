@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Verifications">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="User_Id" TYPE="INT"></Field>
+  <Field Name="Contact" TYPE="VARCHAR"></Field>
+  <Field Name="VerificationCode" TYPE="VARCHAR"></Field>
+  <Field Name="IsVerified" TYPE="BOOL"></Field>
+</Table>

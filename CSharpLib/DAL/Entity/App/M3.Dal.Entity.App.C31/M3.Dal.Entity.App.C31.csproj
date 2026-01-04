@@ -1,0 +1,64 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>M3.Dal.Entity.App</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31\</OutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Code\DAL_EN_BlackList.cs" Link="DAL_EN_BlackList.cs" />
+    <Compile Include="..\..\Code\DAL_EN_CashTrack.cs" Link="DAL_EN_CashTrack.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Coupon.cs" Link="DAL_EN_Coupon.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Delivery_Price.cs" Link="DAL_EN_Delivery_Price.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Delivery_Price_Sub.cs" Link="DAL_EN_Delivery_Price_Sub.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Discount_Type.cs" Link="DAL_EN_Discount_Type.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Employees.cs" Link="DAL_EN_Employees.cs" />
+    <Compile Include="..\..\Code\DAL_EN_FileStorage.cs" Link="DAL_EN_FileStorage.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Gift_Card.cs" Link="DAL_EN_Gift_Card.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Holidays.cs" Link="DAL_EN_Holidays.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Menu.cs" Link="DAL_EN_Menu.cs" />
+    <Compile Include="..\..\Code\DAL_EN_MenuCategory.cs" Link="DAL_EN_MenuCategory.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Menu_Printer.cs" Link="DAL_EN_Menu_Printer.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Mileage.cs" Link="DAL_EN_Mileage.cs" />
+    <Compile Include="..\..\Code\DAL_EN_OnlineOrderRequestRecords.cs" Link="DAL_EN_OnlineOrderRequestRecords.cs" />
+    <Compile Include="..\..\Code\DAL_EN_OrderDetails.cs" Link="DAL_EN_OrderDetails.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Order_Item.cs" Link="DAL_EN_Order_Item.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Order_Type.cs" Link="DAL_EN_Order_Type.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Payment.cs" Link="DAL_EN_Payment.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Ref_PaymentMethod.cs" Link="DAL_EN_Ref_PaymentMethod.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Ref_Printer.cs" Link="DAL_EN_Ref_Printer.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Scheduled_OrderDetails.cs" Link="DAL_EN_Scheduled_OrderDetails.cs" />
+    <Compile Include="..\..\Code\DAL_EN_SquareInfo.cs" Link="DAL_EN_SquareInfo.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Store.cs" Link="DAL_EN_Store.cs" />
+    <Compile Include="..\..\Code\DAL_EN_StoreHours.cs" Link="DAL_EN_StoreHours.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Store_Credit.cs" Link="DAL_EN_Store_Credit.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Sub_Menu.cs" Link="DAL_EN_Sub_Menu.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Sub_Menu_Printer.cs" Link="DAL_EN_Sub_Menu_Printer.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Sub_Order_Item.cs" Link="DAL_EN_Sub_Order_Item.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Tips.cs" Link="DAL_EN_Tips.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Transaction_Fee.cs" Link="DAL_EN_Transaction_Fee.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Users.cs" Link="DAL_EN_Users.cs" />
+    <Compile Include="..\..\Code\DAL_EN_Verifications.cs" Link="DAL_EN_Verifications.cs" />
+    <Compile Include="..\..\Code\DAL_EN_VerificationTokens.cs" Link="DAL_EN_VerificationTokens.cs" />
+    <Compile Include="..\..\Code\DAL_EN_WorkHours.cs" Link="DAL_EN_WorkHours.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Fields\M3.Dal.Fields.C31\M3.Dal.Fields.C31.csproj" />
+    <ProjectReference Include="..\..\..\Harness\M3.Dal.Harness.C31\M3.Dal.Harness.C31.csproj" />
+    <ProjectReference Include="..\..\M3.Dal.Entity.C31\M3.Dal.Entity.C31.csproj" />
+  </ItemGroup>
+
+</Project>

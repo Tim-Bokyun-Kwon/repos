@@ -1,0 +1,15 @@
+Assemblies/*
+BarcodeRenderingFramework-master/src/.vs/*
+BarcodeRenderingFramework-master/src/SampleSite/*
+BarcodeRenderingFramework-master/src/SampleMvcSite/*
+BarcodeRenderingFramework-master/src/**/*.dat
+Console/*
+Square/*
+DEMO/*
+M3POS - Backup 9-1-2024/*
+**/.vs/*
+**/obj/*
+**/bin/*
+**/packages/*
+temp/*
+M3POSAuth.txt

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+    <RootNamespace>M3.POSSettings</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Code\POSSettings.cs" Link="POSSettings.cs" />
+  </ItemGroup>
+
+</Project>

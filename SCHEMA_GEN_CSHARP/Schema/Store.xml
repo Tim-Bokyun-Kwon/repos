@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Store">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_Store" TYPE="VARCHAR" ParentFieldName="true"></Field>
+  <Field Name="NAME" TYPE="VARCHAR"></Field>
+  <Field Name="Address" TYPE="VARCHAR"></Field>
+  <Field Name="Contact" TYPE="VARCHAR"></Field>
+  <Field Name="IpAddress" TYPE="VARCHAR"></Field>
+  <Field Name="Email_Address" TYPE="VARCHAR"></Field>
+  <Field Name="Email_Auth" TYPE="VARCHAR"></Field>
+  <Field Name="Email_Host" TYPE="VARCHAR"></Field>
+  <Field Name="Email_Port" TYPE="VARCHAR"></Field>
+</Table>

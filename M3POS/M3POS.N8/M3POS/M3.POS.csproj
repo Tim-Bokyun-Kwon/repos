@@ -1,0 +1,87 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>M3.POS.F47</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>M3POS.App</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\..\CSharpLib\CreditCardTerminal\Code\WebPayment\WebPaymentInfo.cs" Link="Controllers\WebPaymentInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\CSharpLib\API\Client\M3.WebApiClient.N8\M3.WebApiClient.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\CashDrawer\M3.CashDrawer.N8\M3.CashDrawer.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\CreditCardTerminal\M3.CreditCardTerminal.N8\M3.CreditCardTerminal.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\DAL\M3.Dal.App.N8\M3.Dal.App.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\DAL\Schema\M3.Dal.Schema.N8\M3.Dal.Schema.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Delivery\DoorDash\M3.DoorDash.N8\M3.Delivery.DoorDash.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Delivery\Fantuan\M3.Delivery.Fantuan.N8\M3.Delivery.Fantuan.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Delivery\HungryPanda\M3.Devlivery.HungryPanda.N8\M3.Devlivery.HungryPanda.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Delivery\M3.Delivery.Base.N8\M3.Delivery.Base.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Delivery\Skip\M3.Delivery.Skip.N8\M3.Delivery.Skip.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Delivery\Uber\M3.Uber.N8\M3.Delivery.Uber.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Email\M3.Email.N8\M3.Email.C31\M3.Email.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Email\M3.Email.Payroll.N8\M3.Email.Payroll.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\EncryptionHelper\M3.EncryptionHelper.N8\M3.EncryptionHelper.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Excel\M3.Excel.NPOI.N8\M3.Excel.NPOI.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\IpManager\M3.IpManager.N8\M3.IpManager.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Payroll\M3.Payroll.N8\M3.Payroll.N8\M3.Payroll.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\POSSettings\M3.POSSettings.N8\M3.POSSettings.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Printing\M3.Printing.Receipt.N8\M3.Printing.Receipt.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Rendering\ManagementPanel\M3.ManagementPanel.N8\M3.ManagementPanel.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Rendering\Ordering\M3.Ordering.N8\M3.Ordering.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Rendering\Ordering\M3.Rendering.Ordering.N8\M3.Rendering.Ordering.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Rendering\Settings\M3.Rendering.Settings.N8\M3.Rendering.Settings.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Rendering\StoreCredit\M3.Rendering.StoreCredit.N8\M3.Rendering.StoreCredit.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Rendering\Tools\M3.Rendering.Tools.N8\M3.Rendering.Tools.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\SMS\M3.SMS.N8\M3.SMS.N8.csproj" />
+    <ProjectReference Include="..\..\..\CSharpLib\Users\M3.Users.N8\M3.Users.N8.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CefSharp.Common.NETCore" Version="127.3.50" />
+    <PackageReference Include="CefSharp.OffScreen.NETCore" Version="127.3.50" />
+    <PackageReference Include="CoreWCF.Http" Version="1.6.0" />
+    <PackageReference Include="CoreWCF.Primitives" Version="1.6.0" />
+    <PackageReference Include="ExtCore.WebApplication" Version="9.0.0" />
+    <PackageReference Include="Google.Protobuf" Version="3.28.0" />
+    <PackageReference Include="Grpc.AspNetCore" Version="2.65.0" />
+    <PackageReference Include="Grpc.Tools" Version="2.66.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+    <PackageReference Include="Microsoft.Extensions.Primitives" Version="8.0.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+    <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.0.0" />
+    <PackageReference Include="System.Security.AccessControl" Version="6.0.1" />
+    <PackageReference Include="System.Security.Permissions" Version="8.0.0" />
+    <PackageReference Include="System.Text.Encodings.Web" Version="8.0.0" />
+    <PackageReference Include="System.ServiceModel.Primitives" Version="8.0.0" />
+    <PackageReference Include="System.ServiceModel.Http" Version="8.0.0" />
+    <PackageReference Include="System.ServiceModel.Duplex" Version="6.0.0" />
+    <PackageReference Include="System.ServiceModel.NetTcp" Version="8.0.0" />
+    <PackageReference Include="System.ServiceModel.Security" Version="6.0.0" />
+    <PackageReference Include="System.ServiceModel.Federation" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="M3.StoreCredit.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.StoreCredit.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

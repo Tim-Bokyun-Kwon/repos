@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Payment">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_ORDER" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="SOURCE_TYPE" TYPE="INT"></Field>
+  <Field Name="ID_SOURCE" TYPE="INT"></Field>
+  <Field Name="AMOUNT" TYPE="FLOAT"></Field>
+  <Field Name="PaymentID" TYPE="VARCHAR"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+</Table>

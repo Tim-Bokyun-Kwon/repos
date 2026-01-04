@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\..\M3POS\M3POS.N8\M3POS\WCFService\OnlineOrderInfo.cs" Link="OnlineOrderInfo.cs" />
+    <Compile Include="..\..\..\M3POS\M3POS.N8\M3POS\WCFService\OrderDetailsInfo.cs" Link="OrderDetailsInfo.cs" />
+    <Compile Include="..\..\Rendering\Ordering\Code\Payment\PaymentInfo.cs" Link="PaymentInfo.cs" />
+    <Compile Include="..\Code\WebPayment\WebPayment.cs" Link="WebPayment.cs" />
+    <Compile Include="..\Code\WebPayment\WebPaymentInfo.cs" Link="WebPaymentInfo.cs" />
+    <Compile Include="..\Code\WebPayment\WebPaymentManager.cs" Link="WebPaymentManager.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Square" Version="25.0.0" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Entity\App\M3.Dal.Entity.App.C31\M3.Dal.Entity.App.C31.csproj" />
+    <ProjectReference Include="..\..\DAL\Harness\M3.Dal.Harness.C31\M3.Dal.Harness.C31.csproj" />
+    <ProjectReference Include="..\M3.CreditCardTerminal.C31\M3.CreditCardTerminal.C31.csproj" />
+  </ItemGroup>
+
+</Project>

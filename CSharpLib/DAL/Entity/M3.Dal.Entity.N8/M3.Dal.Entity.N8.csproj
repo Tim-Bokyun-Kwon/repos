@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>M3.Dal.Entity</RootNamespace>
+    <BaseOutputPath>C:\source\source\repos\Assemblies\N8</BaseOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\Const_Order_Type.cs" Link="Const_Order_Type.cs" />
+    <Compile Include="..\Code\DalConst.cs" Link="DalConst.cs" />
+    <Compile Include="..\Code\DalEntity.cs" Link="DalEntity.cs" />
+    <Compile Include="..\Code\Ref_Deliverty_Type.cs" Link="Ref_Deliverty_Type.cs" />
+    <Compile Include="..\Code\Ref_Menu_Type.cs" Link="Ref_Menu_Type.cs" />
+    <Compile Include="..\Code\Ref_Order_Status.cs" Link="Ref_Order_Status.cs" />
+    <Compile Include="..\Code\Ref_Payment_Type.cs" Link="Ref_Payment_Type.cs" />
+    <Compile Include="..\Code\Ref_Restriction_Type.cs" Link="Ref_Restriction_Type.cs" />
+    <Compile Include="..\Code\Ref_Transaction_Type.cs" Link="Ref_Transaction_Type.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="M3.Dal.Fields.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Dal.Fields.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

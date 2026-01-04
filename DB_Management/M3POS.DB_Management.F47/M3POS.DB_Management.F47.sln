@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31005.135
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "M3POS.DB_Management.F47", "M3POS.DB_Management.F47.csproj", "{ED98444B-FE8D-4428-B6F4-07B6BF1F27E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED98444B-FE8D-4428-B6F4-07B6BF1F27E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED98444B-FE8D-4428-B6F4-07B6BF1F27E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED98444B-FE8D-4428-B6F4-07B6BF1F27E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED98444B-FE8D-4428-B6F4-07B6BF1F27E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {425B2FA2-60FB-484E-9FC1-8E31A62F2ED7}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Mileage">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_USER" TYPE="INT"></Field>
+  <Field Name="ID_RESTRICTION" TYPE="INT"></Field>
+  <Field Name="VALUE" TYPE="FLOAT"></Field>
+  <Field Name="ISSUE_DATE" TYPE="DATETIME"></Field>
+  <Field Name="EXPIRY_DATE" TYPE="DATETIME"></Field>
+</Table>

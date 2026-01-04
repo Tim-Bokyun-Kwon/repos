@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Transaction_Fee">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_OrderDetails" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="TransactionType" TYPE="INT"></Field>
+  <Field Name="FeeAmount" TYPE="FLOAT"></Field>
+  <Field Name="Tax" TYPE="FLOAT"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+</Table>

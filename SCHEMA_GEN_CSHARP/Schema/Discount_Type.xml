@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Discount_Type">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID" TYPE="INT"></Field>
+  <Field Name="NAME" TYPE="VARCHAR"></Field>
+  <Field Name="RATE" TYPE="FLOAT"></Field>
+  <Field Name="ID_RESTRICTION" TYPE="INT"></Field>
+  <Field Name="IsOnlyForEmployee" TYPE="BOOL"></Field>
+</Table>

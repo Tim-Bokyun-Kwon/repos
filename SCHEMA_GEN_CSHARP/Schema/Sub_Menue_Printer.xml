@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Sub_Menu_Printer">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_SUB_MENU" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="ID_PRINTER" TYPE="INT"></Field>
+</Table>

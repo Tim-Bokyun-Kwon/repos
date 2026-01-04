@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "M3.Excel.NPOI.N8", "M3.Excel.NPOI.N8.csproj", "{5ACEE077-A552-45B9-8F81-6440E98FEC71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5ACEE077-A552-45B9-8F81-6440E98FEC71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5ACEE077-A552-45B9-8F81-6440E98FEC71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5ACEE077-A552-45B9-8F81-6440E98FEC71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5ACEE077-A552-45B9-8F81-6440E98FEC71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {32CAB9E3-90DF-4AA7-8295-2B1657FB4CF1}
+	EndGlobalSection
+EndGlobal

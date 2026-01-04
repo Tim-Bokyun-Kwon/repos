@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>M3.Email</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Code\EmailInfo.cs" Link="EmailInfo.cs" />
+    <Compile Include="..\..\Code\EmailSettings.cs" Link="EmailSettings.cs" />
+    <Compile Include="..\..\Code\SendEmail.cs" Link="SendEmail.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\..\..\POSSettings\M3.POSSettings.N8\M3.POSSettings.N8.csproj" />
+  </ItemGroup>
+
+</Project>

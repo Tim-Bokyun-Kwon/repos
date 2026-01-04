@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Sub_Order_Item">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_ORDER_ITEM" TYPE="INT" ParentFieldName="true"></Field>
+  <Field Name="ID_SUB_MENU" TYPE="INT"></Field>
+  <Field Name="ID_PRINTER_LOCATION" TYPE="INT"></Field>
+  <Field Name="QUANTITY" TYPE="INT"></Field>
+  <Field Name="NOTE" TYPE="VARCHAR"></Field>
+</Table>

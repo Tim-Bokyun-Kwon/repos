@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>M3.Email.Payroll</RootNamespace>
+    <AssemblyName>M3.Email.Payroll.N8</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <AssemblyTitle>M3.Email.Payroll.F47</AssemblyTitle>
+    <Product>M3.Email.Payroll.F47</Product>
+    <Copyright>Copyright ©  2022</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="M3.Dal.Entity.App.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.App.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Fields.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Fields.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Email.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Email.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.POSSettings.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.POSSettings.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\PayrollEmailInfo.cs">
+      <Link>PayrollEmailInfo.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+  </ItemGroup>
+</Project>

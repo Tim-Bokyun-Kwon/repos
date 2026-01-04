@@ -1,0 +1,7 @@
+﻿<Table Name="Menu">
+  <Field Name="PKEY" Type="INT" NULLABLE="FALSE"></Field>
+  <Field Name="NAME" Type="VARCHAR"></Field>
+  <Field Name="PRICE" Type="FLOAT"></Field>
+  <Field Name="IMAGE_ID" Type="INT"></Field>
+  <Field Name="DESCRIPTION" Type="VARCHAR"></Field>
+</Table>

@@ -1,0 +1,112 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>M3.Ordering</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\BTN_OrderDetails.cs">
+      <Link>BTN_OrderDetails.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\BTN_Ref_Order_Type.cs">
+      <Link>BTN_Ref_Order_Type.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Comments\CommentsPanel.cs">
+      <Link>Comments\CommentsPanel.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Delivery_WebOnline.cs" Link="OrderDetails\Delivery_WebOnline.cs" />
+    <Compile Include="..\Code\Discount\Discount_Renderer.cs">
+      <Link>Discount\Discount_Renderer.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Discount\Employ_Selection.cs">
+      <Link>Discount\Employ_Selection.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Menu\BTN_MenuCategory.cs">
+      <Link>Menu\BTN_MenuCategory.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Menu\BTN_MenuItem.cs">
+      <Link>Menu\BTN_MenuItem.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Menu\CHK_SubMenuItem.cs">
+      <Link>Menu\CHK_SubMenuItem.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Menu\MenuItemBuilder.cs">
+      <Link>Menu\MenuItemBuilder.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Menu\SubMenuPanel.cs">
+      <Link>Menu\SubMenuPanel.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\OD_List.cs" Link="OrderDetails\OD_List.cs" />
+    <Compile Include="..\Code\OrderDetails\BLP_ProcessOrderDetails.cs">
+      <Link>OrderDetails\BLP_ProcessOrderDetails.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\OrderDetails\Model_OrderDetails_Delivery.cs">
+      <Link>OrderDetails\Model_OrderDetails_Delivery.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\OrderedItem.cs">
+      <Link>OrderedItem.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Payment\BTN_Ref_Payment_Method.cs">
+      <Link>Payment\BTN_Ref_Payment_Method.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Payment\PaymentInfo.cs">
+      <Link>Payment\PaymentInfo.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Payment\PaymentPanel.cs">
+      <Link>Payment\PaymentPanel.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\ScheduledOrder\DBL_ScheduledOrder.cs">
+      <Link>ScheduledOrder\DBL_ScheduledOrder.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\ScheduledOrder\Processor_ScheduledOrder.cs">
+      <Link>ScheduledOrder\Processor_ScheduledOrder.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\ScheduledOrder\ScheduleSetting.cs">
+      <Link>ScheduledOrder\ScheduleSetting.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\SplitBill\BillInfo.cs">
+      <Link>SplitBill\BillInfo.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\SplitBill\Billing.cs">
+      <Link>SplitBill\Billing.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\SplitBill\CHK_OrderedItem.cs">
+      <Link>SplitBill\CHK_OrderedItem.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\SplitBill\SplitBillSetupPanel.cs">
+      <Link>SplitBill\SplitBillSetupPanel.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\StoreCredit\StoreCredit_Renderer.cs">
+      <Link>StoreCredit\StoreCredit_Renderer.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.122" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+    <PackageReference Include="System.Runtime.Caching" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Extended.Wpf.Toolkit" Version="4.6.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\API\Client\M3.WebApiClient.N8\M3.WebApiClient.N8.csproj" />
+    <ProjectReference Include="..\..\..\CashDrawer\M3.CashDrawer.N8\M3.CashDrawer.N8.csproj" />
+    <ProjectReference Include="..\..\..\CreditCardTerminal\M3.CreditCardTerminal.N8\M3.CreditCardTerminal.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\M3.Dal.App.N8\M3.Dal.App.N8.csproj" />
+    <ProjectReference Include="..\..\..\Delivery\M3.Delivery.Base.N8\M3.Delivery.Base.N8.csproj" />
+    <ProjectReference Include="..\..\..\Printing\M3.Printing.Receipt.N8\M3.Printing.Receipt.N8.csproj" />
+    <ProjectReference Include="..\..\..\StoreCredit\M3.StoreCredit.N8\M3.StoreCredit.N8.csproj" />
+    <ProjectReference Include="..\..\ManagementPanel\M3.ManagementPanel.N8\M3.ManagementPanel.N8.csproj" />
+    <ProjectReference Include="..\..\Tools\M3.Rendering.Tools.N8\M3.Rendering.Tools.N8.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Users">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="CONTACT" TYPE="VARCHAR"></Field>
+  <Field Name="EMAIL" TYPE="VARCHAR"></Field>
+  <Field Name="FNAME" TYPE="VARCHAR"></Field>
+  <Field Name="LNAME" TYPE="VARCHAR"></Field>
+  <Field Name="ISCONSCENTPROMO" TYPE="BOOL"></Field>
+  <Field Name="STORE_CREDIT_BALANCE" TYPE="FLOAT"></Field>
+  <Field Name="PW" TYPE="VARCHAR"></Field>
+  <Field Name="Token" TYPE="VARCHAR"></Field>
+  <Field Name="TokenExpiryDate" TYPE="DATETIME"></Field>
+  <Field Name="IsActive" TYPE="BOOL"></Field>
+  <Field Name="GroupId" TYPE="INT"></Field>
+</Table>

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Code\WebPayment\WebPayment.cs" Link="WebPayment.cs" />
+    <Compile Include="..\Code\WebPayment\WebPaymentInfo.cs" Link="WebPaymentInfo.cs" />
+    <Compile Include="..\Code\WebPayment\WebPaymentManager.cs" Link="WebPaymentManager.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Square" Version="38.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\M3.CreditCardTerminal.N8\M3.CreditCardTerminal.N8.csproj" />
+  </ItemGroup>
+
+</Project>

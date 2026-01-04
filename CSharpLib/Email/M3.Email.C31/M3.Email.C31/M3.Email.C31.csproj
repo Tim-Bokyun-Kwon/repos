@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>M3.Email</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31</OutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\CSharpLib\bin\C31</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Code\EmailInfo.cs" Link="EmailInfo.cs" />
+    <Compile Include="..\..\Code\EmailSettings.cs" Link="EmailSettings.cs" />
+    <Compile Include="..\..\Code\SendEmail.cs" Link="SendEmail.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="M3.Dal.Harness.C31">
+      <HintPath>..\..\..\bin\C31\netcoreapp3.1\M3.Dal.Harness.C31.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.POSSettings.C31">
+      <HintPath>..\..\..\bin\C31\netcoreapp3.1\M3.POSSettings.C31.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

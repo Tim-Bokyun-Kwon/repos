@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="OnlineOrderRequestRecords" ThemeId="100">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="Requests" TYPE="TEXT"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+</Table>

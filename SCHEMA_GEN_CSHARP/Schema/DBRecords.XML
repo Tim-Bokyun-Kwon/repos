@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="DBRecords" ThemeId="100">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="Entity_Before" TYPE="VARCHAR" LENGTH="MAX"></Field>
+  <Field Name="Entity_After" TYPE="VARCHAR" LENGTH="MAX"></Field>
+  <Field Name="FieldsChanged" TYPE="VARCHAR"></Field>
+  <Field Name="ChangeType" TYPE="INT"></Field>
+  <Field Name="DATE" TYPE="DATETIME"></Field>
+</Table>

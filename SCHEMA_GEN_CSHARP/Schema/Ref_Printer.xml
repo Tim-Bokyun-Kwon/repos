@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Ref_Printer">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="NAME" TYPE="VARCHAR"></Field>
+</Table>

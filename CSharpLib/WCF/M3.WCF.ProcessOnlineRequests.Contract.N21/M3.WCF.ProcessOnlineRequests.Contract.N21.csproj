@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <RootNamespace>M3.WCF.ProcessOnlineRequests.Contract</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\M3POS\Dlls\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\M3.WCF.ProcessOnlineRequests.F47\BLP_ProcessRequestedOrder.cs" Link="BLP_ProcessRequestedOrder.cs" />
+    <Compile Include="..\M3.WCF.ProcessOnlineRequests.F47\IRequestsOrder.cs" Link="IRequestsOrder.cs" />
+    <Compile Include="..\M3.WCF.ProcessOnlineRequests.F47\OnlineOrderInfo.cs" Link="OnlineOrderInfo.cs" />
+    <Compile Include="..\M3.WCF.ProcessOnlineRequests.F47\OrderDetailsInfo.cs" Link="OrderDetailsInfo.cs" />
+    <Compile Include="..\M3.WCF.ProcessOnlineRequests.F47\ProcessRequestsOrder.cs" Link="ProcessRequestsOrder.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.ServiceModel.Primitives" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.App.F47\M3.Dal.Entity.App.F47.csproj" />
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.F47\M3.Dal.Entity.F47.csproj" />
+    <ProjectReference Include="..\..\DAL\Fields\M3.Dal.Fields.F47\M3.Dal.Fields.F47.csproj" />
+    <ProjectReference Include="..\..\DAL\M3.Dal.App.F47\M3.Dal.App.F47.csproj" />
+    <ProjectReference Include="..\..\Rendering\Ordering\M3.Ordering.F47\M3.Ordering.F47.csproj" />
+    <ProjectReference Include="..\..\Rendering\Ordering\M3.Rendering.Ordering.F47\M3.Rendering.Ordering.F47.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="M3.Dal.Harness.F47">
+      <HintPath>..\..\..\M3POS\Dlls\M3.Dal.Harness.F47.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

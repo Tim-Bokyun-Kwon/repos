@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <RootNamespace>M3.Store</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DAL\Entity\App\M3.Dal.Entity.App.C31\M3.Dal.Entity.App.C31.csproj" />
+    <ProjectReference Include="..\..\DAL\Entity\M3.Dal.Entity.C31\M3.Dal.Entity.C31.csproj" />
+    <ProjectReference Include="..\..\DAL\Fields\M3.Dal.Fields.C31\M3.Dal.Fields.C31.csproj" />
+    <ProjectReference Include="..\..\DAL\Harness\M3.Dal.Harness.C31\M3.Dal.Harness.C31.csproj" />
+  </ItemGroup>
+
+</Project>

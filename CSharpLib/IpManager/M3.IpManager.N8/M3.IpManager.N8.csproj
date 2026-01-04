@@ -1,0 +1,55 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>M3.IpManager</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <AssemblyTitle>M3.IpManager.F47</AssemblyTitle>
+    <Product>M3.IpManager.F47</Product>
+    <Copyright>Copyright ©  2022</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="M3.Dal.Entity.App.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.App.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Entity.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Fields.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Fields.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Harness.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.Dal.Harness.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.SMS.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.SMS.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.WebApiClient.N8">
+      <HintPath>..\..\..\Assemblies\net8.0\M3.WebApiClient.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\IpManager.cs">
+      <Link>IpManager.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
+    <PackageReference Include="Twilio" Version="7.2.3" />
+  </ItemGroup>
+</Project>

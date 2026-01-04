@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="Coupon">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="ID_USER" TYPE="INT"></Field>
+  <Field Name="TYPE" TYPE="INT"></Field>
+  <Field Name="CODE" TYPE="VARCHAR"></Field>
+  <Field Name="ID_RESTRICTION" TYPE="INT"></Field>
+  <Field Name="VALUE" TYPE="FLOAT"></Field>
+  <Field Name="ISSUE_DATE" TYPE="DATETIME"></Field>
+  <Field Name="EXPIRY_DATE" TYPE="DATETIME"></Field>
+  <Field Name="CLAIM_DATE" TYPE="DATETIME"></Field>
+  <Field Name="ISCLAIMED" TYPE="BOOL"></Field>
+  <Field Name="ID_OrderDetails" TYPE="INT" ParentTableName="OrderDetails"></Field>
+  <Field Name="ID_Store" TYPE="INT" ParentTableName="Store"></Field>
+</Table>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Table Name="VerificationTokens">
+  <Field Name="PKEY" TYPE="INT" NULLABLE="FALSE"></Field>
+  <Field Name="Theme_ID" TYPE="VARCHAR" NULLABLE="FALSE"></Field>
+  <Field Name="ID_USER" TYPE="INT" ParentTableName="Users" ParentValueColumn="CONTACT"></Field>
+  <Field Name="ID_Store" TYPE="INT"></Field>
+  <Field Name="Token" TYPE="VARCHAR"></Field>
+  <Field Name="EXPIRY_DATE" TYPE="DATETIME"></Field>
+  <Field Name="IsConsumed" TYPE="BOOL"></Field>
+</Table>

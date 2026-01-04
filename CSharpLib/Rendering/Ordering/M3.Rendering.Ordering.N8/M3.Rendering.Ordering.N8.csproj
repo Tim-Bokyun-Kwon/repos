@@ -1,0 +1,133 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>M3.Rendering.Ordering</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <OutputPath>C:\source\source\repos\Assemblies</OutputPath>
+    <BaseOutputPath>C:\source\source\repos\Assemblies</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="M3.CashDrawer.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.CashDrawer.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.CreditCardTerminal.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.CreditCardTerminal.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.App.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Dal.App.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.App.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Dal.Entity.App.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Entity.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Dal.Entity.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Fields.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.Dal.Fields.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Harness.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Dal.Harness.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Delivery.Base.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.Delivery.Base.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Excel.NPOI.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Excel.NPOI.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.IpManager.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.IpManager.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.ManagementPanel.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.ManagementPanel.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Ordering.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.Ordering.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Payroll.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.Payroll.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Printing.Receipt.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.Printing.Receipt.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Rendering.Settings.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.Rendering.Settings.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Rendering.StoreCredit.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.Rendering.StoreCredit.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Rendering.Tools.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.Rendering.Tools.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.SMS.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0-windows\M3.SMS.N8.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.StoreCredit.N8">
+      <HintPath>..\..\..\..\Assemblies\net8.0\M3.StoreCredit.N8.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\Rendering\BLP_SaveSalesFile.cs">
+      <Link>BLP_SaveSalesFile.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\CreditCardTransaction.cs">
+      <Link>CreditCardTransaction.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\Dashboard.cs">
+      <Link>Dashboard.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\DBL_SalesSummary.cs">
+      <Link>DBL_SalesSummary.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\DeliveryRegisterKeypad.cs">
+      <Link>DeliveryRegisterKeypad.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\Dsh_Schedule.cs">
+      <Link>Dsh_Schedule.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\MainWindow.cs">
+      <Link>MainWindow.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\OD_Menu.cs">
+      <Link>OD_Menu.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\RD_Ordering.cs">
+      <Link>RD_Ordering.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\SalesControl.cs">
+      <Link>SalesControl.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\SalesSummary.cs">
+      <Link>SalesSummary.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\Rendering\SalesSummaryInfo.cs" Link="SalesSummaryInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+    <PackageReference Include="Twilio" Version="7.2.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\CashDrawer\M3.CashDrawer.N8\M3.CashDrawer.N8.csproj" />
+    <ProjectReference Include="..\..\..\CreditCardTerminal\M3.CreditCardTerminal.N8\M3.CreditCardTerminal.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Entity\M3.Dal.Entity.App.N8\M3.Dal.Entity.App.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Entity\M3.Dal.Entity.N8\M3.Dal.Entity.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Fields\M3.Dal.Fields.N8\M3.Dal.Fields.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\Harness\M3.Dal.Harness.N8\M3.Dal.Harness.N8.csproj" />
+    <ProjectReference Include="..\..\..\DAL\M3.Dal.App.N8\M3.Dal.App.N8.csproj" />
+    <ProjectReference Include="..\..\..\Delivery\M3.Delivery.Base.N8\M3.Delivery.Base.N8.csproj" />
+    <ProjectReference Include="..\..\..\Excel\M3.Excel.NPOI.N8\M3.Excel.NPOI.N8.csproj" />
+    <ProjectReference Include="..\..\..\IpManager\M3.IpManager.N8\M3.IpManager.N8.csproj" />
+    <ProjectReference Include="..\..\..\Payroll\M3.Payroll.N8\M3.Payroll.N8\M3.Payroll.N8.csproj" />
+    <ProjectReference Include="..\..\..\Printing\M3.Printing.Receipt.N8\M3.Printing.Receipt.N8.csproj" />
+    <ProjectReference Include="..\..\..\SMS\M3.SMS.N8\M3.SMS.N8.csproj" />
+    <ProjectReference Include="..\..\..\StoreCredit\M3.StoreCredit.N8\M3.StoreCredit.N8.csproj" />
+    <ProjectReference Include="..\..\ManagementPanel\M3.ManagementPanel.N8\M3.ManagementPanel.N8.csproj" />
+    <ProjectReference Include="..\..\Settings\M3.Rendering.Settings.N8\M3.Rendering.Settings.N8.csproj" />
+    <ProjectReference Include="..\..\StoreCredit\M3.Rendering.StoreCredit.N8\M3.Rendering.StoreCredit.N8.csproj" />
+    <ProjectReference Include="..\..\Tools\M3.Rendering.Tools.N8\M3.Rendering.Tools.N8.csproj" />
+    <ProjectReference Include="..\M3.Ordering.N8\M3.Ordering.N8.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6878FC7A-9518-4DF2-A5A1-33A431BE19B3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>M3.Dal.Entity.App</RootNamespace>
+    <AssemblyName>M3.Dal.Entity.App.F47</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\..\..\M3POS\Dlls\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\..\..\M3POS\Dlls\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="M3.Dal.Entity.F47">
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.Entity.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Fields.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.Fields.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="M3.Dal.Harness.F47, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\M3POS\Dlls\M3.Dal.Harness.F47.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Code\DAL_EN_CashTrack.cs">
+      <Link>DAL_EN_CashTrack.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Comments.cs">
+      <Link>DAL_EN_Comments.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Coupon.cs">
+      <Link>DAL_EN_Coupon.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Delivery_Price.cs">
+      <Link>DAL_EN_Delivery_Price.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Delivery_Price_Sub.cs">
+      <Link>DAL_EN_Delivery_Price_Sub.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Discount_Type.cs">
+      <Link>DAL_EN_Discount_Type.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Employees.cs">
+      <Link>DAL_EN_Employees.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_FileStorage.cs">
+      <Link>DAL_EN_FileStorage.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Gift_Card.cs">
+      <Link>DAL_EN_Gift_Card.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_IpManager.cs">
+      <Link>DAL_EN_IpManager.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Menu.cs">
+      <Link>DAL_EN_Menu.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_MenuCategory.cs">
+      <Link>DAL_EN_MenuCategory.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Menu_Printer.cs">
+      <Link>DAL_EN_Menu_Printer.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Mileage.cs">
+      <Link>DAL_EN_Mileage.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_OrderDetails.cs">
+      <Link>DAL_EN_OrderDetails.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Order_Item.cs">
+      <Link>DAL_EN_Order_Item.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Order_Type.cs">
+      <Link>DAL_EN_Order_Type.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Payment.cs">
+      <Link>DAL_EN_Payment.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Ref_PaymentMethod.cs">
+      <Link>DAL_EN_Ref_PaymentMethod.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Ref_Printer.cs">
+      <Link>DAL_EN_Ref_Printer.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Scheduled_OrderDetails.cs">
+      <Link>DAL_EN_Scheduled_OrderDetails.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Store_Credit.cs">
+      <Link>DAL_EN_Store_Credit.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Sub_Menu.cs">
+      <Link>DAL_EN_Sub_Menu.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Sub_Menu_Printer.cs">
+      <Link>DAL_EN_Sub_Menu_Printer.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Sub_Order_Item.cs">
+      <Link>DAL_EN_Sub_Order_Item.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Tips.cs">
+      <Link>DAL_EN_Tips.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Transaction_Fee.cs">
+      <Link>DAL_EN_Transaction_Fee.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Users.cs">
+      <Link>DAL_EN_Users.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_Verifications.cs">
+      <Link>DAL_EN_Verifications.cs</Link>
+    </Compile>
+    <Compile Include="..\Code\DAL_EN_WorkHours.cs">
+      <Link>DAL_EN_WorkHours.cs</Link>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
