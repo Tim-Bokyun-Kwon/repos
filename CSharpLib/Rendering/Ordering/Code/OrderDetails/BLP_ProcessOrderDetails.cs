@@ -222,7 +222,7 @@ namespace M3.Ordering
                     orderDetails.ID_USER.Value = anInfo.CurrentOrderDetails.ID_USER.Value;
                 }
 
-                if (anInfo.OrderType == Ref_Order_Type.Delievery || anInfo.OrderType == Ref_Order_Type.Online)
+                if (anInfo.OrderType == Ref_Order_Type.Delivery || anInfo.OrderType == Ref_Order_Type.Online)
                 {
                     orderDetails.DELIVERY_ID.Value = anInfo.SelectedDelivery.DeliveryNumber;
                     orderDetails.DELIVERY_TYPE.Value = anInfo.SelectedDelivery.TypeValue;
@@ -503,7 +503,7 @@ namespace M3.Ordering
                 int created = DoCreateOrderDetails(info);
                 UpdateComments(info.CurrentComment, info.CurrentOrderDetails);
 
-                if (info.OrderType == Ref_Order_Type.Delievery)
+                if (info.OrderType == Ref_Order_Type.Delivery)
                 {
                     PrintOrder(aButtonContent, info);
                     UpdateOrderDetailsWithStatus(Ref_Order_Status.FinishPayment, info);
@@ -585,7 +585,7 @@ namespace M3.Ordering
                     DAL_EN_Sub_Menu subMenu = new DAL_EN_Sub_Menu();
                     subMenu.Key = subItem.ID_SUB_MENU.Value;
                     harness.Read(subMenu);
-                    if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delievery)
+                    if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delivery)
                     {
                         //update sub item price for delivery
                     }

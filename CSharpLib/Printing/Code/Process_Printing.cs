@@ -117,7 +117,7 @@ namespace M3.Printing.Receipt
         cookPrint.OrderList = ordersPrinted;
         cookPrint.Status = (Ref_Order_Status)anOrderDetails.STATUS.Value;
         cookPrint.OrderType = (Ref_Order_Type)anOrderDetails.ID_ORDER_TYPE.Value;
-        if (cookPrint.OrderType == Ref_Order_Type.Delievery)
+        if (cookPrint.OrderType == Ref_Order_Type.Delivery)
         {
           cookPrint.SelectedDelivery = DeliveryManager.GetDelivery(anOrderDetails.DELIVERY_TYPE.Value);
           cookPrint.DeliveryNumber = anOrderDetails.DELIVERY_ID.Value;
@@ -181,7 +181,7 @@ namespace M3.Printing.Receipt
         {
           ManagePrint.OrderType = (Ref_Order_Type)anOrderDetails.ID_ORDER_TYPE.Value;
         }
-        if (ManagePrint.OrderType == Ref_Order_Type.Delievery && !anOrderDetails.DELIVERY_TYPE.IsNull)
+        if (ManagePrint.OrderType == Ref_Order_Type.Delivery && !anOrderDetails.DELIVERY_TYPE.IsNull)
         {
           ManagePrint.SelectedDelivery = DeliveryManager.GetDelivery(anOrderDetails.DELIVERY_TYPE.Value);
           ManagePrint.DeliveryNumber = anOrderDetails.DELIVERY_ID.Value;

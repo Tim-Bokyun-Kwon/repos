@@ -39,7 +39,7 @@ namespace M3.Printing.Receipt
                 //start pringting items ordered
                 ev.Graphics.DrawString(string.Format("Order Number: {0}", OrderNumber), logoNameFont, System.Drawing.Brushes.Black, xPos, yPos);
 
-                if ((OrderType == Ref_Order_Type.Delievery) && !string.IsNullOrEmpty(DeliveryNumber))
+                if ((OrderType == Ref_Order_Type.Delivery) && !string.IsNullOrEmpty(DeliveryNumber))
                 {
                     yPos += FontSize + 25;
                     ev.Graphics.DrawString(string.Format("{1}: {0}", DeliveryNumber, SelectedDelivery.ToString()), logoNameFont, System.Drawing.Brushes.Black, xPos, yPos);

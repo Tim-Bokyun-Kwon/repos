@@ -11,7 +11,7 @@ namespace M3.Dal.Entity
     None = -1,
     Hall,
     TakeOut,
-    Delievery,
+    Delivery,
     Schedule,
     Online
   }

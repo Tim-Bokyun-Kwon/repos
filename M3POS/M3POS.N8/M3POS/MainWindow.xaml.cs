@@ -347,14 +347,14 @@ namespace M3POS
 
         private void Window_OnClosing(object sender, CancelEventArgs e)
         {
-            if (fDashBoard.fTipsProcessor != null)
+            if (fDashBoard.TipsProcessor != null)
             {
-                fDashBoard.fTipsProcessor.Dispose();
+                fDashBoard.TipsProcessor.Dispose();
             }
 
-            if (fDashBoard.fScheduledOrderProcesser != null)
+            if (fDashBoard.ScheduledOrderProcesser != null)
             {
-                fDashBoard.fScheduledOrderProcesser.Dispose();
+                fDashBoard.ScheduledOrderProcesser.Dispose();
             }
 
             if (webApp != null)

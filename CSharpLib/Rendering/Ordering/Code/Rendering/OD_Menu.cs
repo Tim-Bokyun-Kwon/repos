@@ -128,7 +128,7 @@ namespace M3.Rendering.Ordering
             CatPanel.Children.Add(NotificationService);
             rOrderFrame.NotificationService = NotificationService;
 
-            if (rOrderFrame.OrderType == Ref_Order_Type.Delievery)
+            if (rOrderFrame.OrderType == Ref_Order_Type.Delivery)
             {
                 Button RegisterDeliverNumber = new Button();
                 RegisterDeliverNumber.Content = "Register Delivery Number";

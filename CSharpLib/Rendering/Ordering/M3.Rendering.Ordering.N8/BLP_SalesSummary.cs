@@ -269,7 +269,7 @@ namespace M3.Rendering.Ordering
                         continue;
                 }
 
-                if (m_moduler != 0 && od.ID_ORDER_TYPE.Value != (int)Ref_Order_Type.Delievery && ++idx % m_moduler == 0)
+                if (m_moduler != 0 && od.ID_ORDER_TYPE.Value != (int)Ref_Order_Type.Delivery && ++idx % m_moduler == 0)
                     continue;
 
                 //if (moduler != 0 && ++idx % moduler < 1)
@@ -357,7 +357,7 @@ namespace M3.Rendering.Ordering
                 //transaction fee
                 if (result.TransactionsLookup.ContainsKey(od.PKEY.Value))
                 {
-                    if (od.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delievery)
+                    if (od.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delivery)
                     {
                         List<DAL_EN_Transaction_Fee> fees = result.TransactionsLookup[od.Key];
                         foreach (DAL_EN_Transaction_Fee fee in fees)

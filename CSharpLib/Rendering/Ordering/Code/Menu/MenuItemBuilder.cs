@@ -37,7 +37,7 @@ namespace M3.Rendering.Ordering
             result[mu.ID_CAT.Value] = new List<DAL_EN_Menu>();
           }
 
-          if (anOrderType == Ref_Order_Type.Delievery.ToString() && aDeliveryTypeValue.HasValue)
+          if (anOrderType == Ref_Order_Type.Delivery.ToString() && aDeliveryTypeValue.HasValue)
           {
             List<FilterOption> filters = new List<FilterOption>();
             DAL_EN_Delivery_Price delPrice = new DAL_EN_Delivery_Price() { ParentKey = mu.PKEY.Value };
@@ -73,7 +73,7 @@ namespace M3.Rendering.Ordering
             continue;
 
           string orderLookupKey = string.Empty;
-          if (orderType == Ref_Order_Type.Delievery.ToString())
+          if (orderType == Ref_Order_Type.Delivery.ToString())
           {
             foreach (string deleiveryType in DeliveryManager.GetAllKeys())
             {

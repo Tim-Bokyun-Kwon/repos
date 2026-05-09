@@ -1044,7 +1044,7 @@ namespace M3.Rendering.Ordering
                         DoFinishProcess();
                         DoClearAndGoBackToOrderPnl();
                     }
-                    else if (rPanelInfo.OrderType == Ref_Order_Type.Delievery)
+                    else if (rPanelInfo.OrderType == Ref_Order_Type.Delivery)
                     {
                         UpdateDeliveryOrderDetails(Ref_Order_Status.FinishPayment);
                         Processor_Transaction_Fees.ProcessDalDeliveryTransactionFee(Order.PKEY.Value, Order.AMOUNT.Value, Order.DELIVERY_TYPE.Value, Order.DATE.Value);

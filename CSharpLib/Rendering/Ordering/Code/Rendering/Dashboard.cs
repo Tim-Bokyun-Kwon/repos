@@ -28,15 +28,14 @@ namespace M3.Rendering.Ordering
         private StackPanel fDetails;
         private ScrollViewer fOrderListDetails;
         private Window fMainWindow;
-        public Processor_Updating_Tips fTipsProcessor;
-        public Processor_ScheduledOrder fScheduledOrderProcesser;
+        public Processor_Updating_Tips TipsProcessor;
+        public Processor_ScheduledOrder ScheduledOrderProcesser;
         private DatePicker fStartPicker;
         public Ref_Order_Type CurrentOrderType = Ref_Order_Type.None;
         private Dictionary<Ref_Order_Type, BTN_Ref_Order_Type> fTypeButtons = new Dictionary<Ref_Order_Type, BTN_Ref_Order_Type>();
 
         public static Color DefaultBTN_Color;
         public static Color SelectedColor;
-        //public static Brush SelectedColor = new SolidColorBrush(Color.FromRgb(207, 236, 250));
 
         static Dashboard()
         {
@@ -54,15 +53,15 @@ namespace M3.Rendering.Ordering
             fStartPicker.SelectedDateChanged += StartPicker_Changed;
             fStartPicker.LayoutTransform = new ScaleTransform(1.5, 1.5);
             //fStartPicker.Height = ITEM_HEIGHT;
-            if (fTipsProcessor == null)
+            if (TipsProcessor == null)
             {
-                fTipsProcessor = new Processor_Updating_Tips();
-                fTipsProcessor.Start();
+                TipsProcessor = new Processor_Updating_Tips();
+                TipsProcessor.Start();
             }
-            if (fScheduledOrderProcesser == null)
+            if (ScheduledOrderProcesser == null)
             {
-                fScheduledOrderProcesser = new Processor_ScheduledOrder();
-                fScheduledOrderProcesser.Start();
+                ScheduledOrderProcesser = new Processor_ScheduledOrder();
+                ScheduledOrderProcesser.Start();
             }
             SetupColumnsRows();
         }
@@ -556,7 +555,7 @@ namespace M3.Rendering.Ordering
                             orderDisplay += "\n" + cuscontact;
                         }
 
-                        if (aOrderType == Ref_Order_Type.Delievery && !orderD.DELIVERY_TYPE.IsNull)
+                        if (aOrderType == Ref_Order_Type.Delivery && !orderD.DELIVERY_TYPE.IsNull)
                         {
                             DeliveryBase delType = DeliveryManager.GetDelivery(orderD.DELIVERY_TYPE.Value);
                             orderDisplay += "\n" + delType.ID;
@@ -611,9 +610,6 @@ namespace M3.Rendering.Ordering
             aPanel.Children.Add(Gen_Grid.RenderGrid(subDetails));
         }
 
-
-        //private int MAX_ITEMS_NUMBER = 20;
-
         private void OrderType_Click(object sender, RoutedEventArgs e)
         {
             fDetails.Children.Clear();
@@ -631,12 +627,17 @@ namespace M3.Rendering.Ordering
                     {
                         btnType.Value.Background = new SolidColorBrush(SelectedColor);
                     }
+                    else if (btnType.Key == Ref_Order_Type.Online)
+                    {
+                        btnType.Value.Background = GetOnlieOrderButtonBackground(false);
+                    }
                     else
                     {
                         btnType.Value.Background = new SolidColorBrush(DefaultBTN_Color);
                     }
                 }
             }
+
             switch (btn.OrderType)
             {
                 case Ref_Order_Type.Schedule:
@@ -647,7 +648,7 @@ namespace M3.Rendering.Ordering
                     break;
 
                 case Ref_Order_Type.TakeOut:
-                case Ref_Order_Type.Delievery:
+                case Ref_Order_Type.Delivery:
                 default:
                     RenderTakeoutDeliveryItems(fDetails, btn.OrderType);
                     break;
@@ -665,7 +666,7 @@ namespace M3.Rendering.Ordering
         //need to modify code to work with given orderdetails
         private void RenderingOrderPage(Ref_Order_Type aOrderType, DAL_EN_OrderDetails anOrderDetails)
         {
-            RD_Ordering order = new RD_Ordering(fMainWindow, fTipsProcessor);
+            RD_Ordering order = new RD_Ordering(fMainWindow, TipsProcessor);
             order.OrderType = aOrderType;
             order.Initialize(anOrderDetails, RenderingOrderPage, BackToDashboard);
             //retrieving menu categoty

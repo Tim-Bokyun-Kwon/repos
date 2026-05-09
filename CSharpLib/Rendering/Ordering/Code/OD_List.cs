@@ -135,7 +135,7 @@ namespace M3.Rendering.Ordering
             fOrderTypeCmb = GenOrderTypeCombo();
             //fOrderTypeCmb.SelectedItem = OrderType.ToString();
             gridinfo.Add(new GridInfo() { Component = fOrderTypeCmb });
-            if (OrderType == Ref_Order_Type.Delievery)
+            if (OrderType == Ref_Order_Type.Delivery)
             {
                 GenDeliveryCombo();
                 gridinfo.Add(new GridInfo()
@@ -227,14 +227,14 @@ namespace M3.Rendering.Ordering
             updateBtn.Click += UpdateOrder_Click;
             updateBtn.Style = roundBTNStyle;
             updateBtn.Margin = new Thickness(5);
-            updateBtn.IsEnabled = CurrentOrderDetails != null && (CurrentOrderDetails.STATUS.Value != (int)Ref_Order_Status.FinishPayment || OrderType == Ref_Order_Type.Delievery);
+            updateBtn.IsEnabled = CurrentOrderDetails != null && (CurrentOrderDetails.STATUS.Value != (int)Ref_Order_Status.FinishPayment || OrderType == Ref_Order_Type.Delivery);
             paymentInfo.Add(new GridInfo() { Component = updateBtn });
 
             m_paymentBtn = new Button() { Content = "Payment" };
             m_paymentBtn.Click += MakePayment;
             m_paymentBtn.Margin = new Thickness(5);
             m_paymentBtn.Style = roundBTNStyle;
-            m_paymentBtn.IsEnabled = CurrentOrderDetails != null && CurrentOrderDetails.STATUS.Value != (int)Ref_Order_Status.FinishPayment && OrderType != Ref_Order_Type.Delievery;
+            m_paymentBtn.IsEnabled = CurrentOrderDetails != null && CurrentOrderDetails.STATUS.Value != (int)Ref_Order_Status.FinishPayment && OrderType != Ref_Order_Type.Delivery;
             if (TerminalManagement.MODE == TerminalMode.Sandbox)
             {
                 m_paymentBtn.Background = new SolidColorBrush(Colors.Yellow);
@@ -487,7 +487,7 @@ namespace M3.Rendering.Ordering
 
             try
             {
-                if (OrderType == Ref_Order_Type.Delievery)
+                if (OrderType == Ref_Order_Type.Delivery)
                 {
                     if (SelectedDelivery == null)
                     {
@@ -626,7 +626,7 @@ namespace M3.Rendering.Ordering
 
             CurrentOrderDetails = anOrderDetails.Clone() as DAL_EN_OrderDetails;
             UpdateNotificationStatus();
-            if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delievery)
+            if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delivery)
             {
                 GenDeliveryCombo();
                 DeliveryBase selectedDelivery = DeliveryManager.GetDelivery(anOrderDetails.DELIVERY_TYPE.Value);
@@ -649,7 +649,7 @@ namespace M3.Rendering.Ordering
                     harness.Read(menu);
 
 
-                    if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delievery)
+                    if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delivery)
                     {
                         UpdateDeliveryPrice(anOrderDetails, harness, item, menu);
                     }
@@ -679,7 +679,7 @@ namespace M3.Rendering.Ordering
                 DAL_EN_Sub_Menu subMenu = new DAL_EN_Sub_Menu();
                 subMenu.Key = subItem.ID_SUB_MENU.Value;
                 harness.Read(subMenu);
-                if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delievery)
+                if (anOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delivery)
                 {
                     //update sub item price for delivery
                 }
@@ -737,7 +737,7 @@ namespace M3.Rendering.Ordering
                 return;
 
             SelectedDelivery.DeliveryNumber = aDeliveryNumber;
-            if (CurrentOrderDetails != null && CurrentOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delievery && CurrentOrderDetails.Key > 0)
+            if (CurrentOrderDetails != null && CurrentOrderDetails.ID_ORDER_TYPE.Value == (int)Ref_Order_Type.Delivery && CurrentOrderDetails.Key > 0)
             {
                 using (DalHarness harness = new DalHarness())
                 {

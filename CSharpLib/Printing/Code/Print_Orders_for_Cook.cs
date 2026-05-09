@@ -61,7 +61,7 @@ namespace M3.Printing.Receipt
 
                 ev.Graphics.DrawString(string.Format("Order Number: {0}", OrderNumber), printFont, System.Drawing.Brushes.Black, xPos, yPos);
 
-                if ((OrderType == Ref_Order_Type.Delievery) && !string.IsNullOrEmpty(DeliveryNumber))
+                if ((OrderType == Ref_Order_Type.Delivery) && !string.IsNullOrEmpty(DeliveryNumber))
                 {
                     yPos += FontSize + 20;
                     ev.Graphics.DrawString(string.Format("{1}: {0}", DeliveryNumber, SelectedDelivery.ToString()), logoNameFont, System.Drawing.Brushes.Black, xPos, yPos);
