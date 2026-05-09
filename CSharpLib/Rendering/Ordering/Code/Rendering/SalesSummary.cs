@@ -3,6 +3,7 @@ using M3.Dal.Entity;
 using M3.Dal.Harness;
 using M3.Delivery.Base;
 using M3.Printing.Receipt;
+using Microsoft.Win32;
 using System;
 using System.Collections.Generic;
 using System.Windows;
@@ -116,7 +117,7 @@ namespace M3.Rendering.Ordering
             if (fDateOptions == null)
             {
                 fDateOptions = new ComboBox();
-                fDateOptions.ItemsSource = new List<string>() { BLP_SalesSummary.OPTION_DAILY, BLP_SalesSummary.OPTION_MONTHLY };
+                fDateOptions.ItemsSource = new List<string>() { BLP_SalesSummary.OPTION_DAILY, BLP_SalesSummary.OPTION_MONTHLY, BLP_SalesSummary.OPTION_QUATERLY };
                 fDateOptions.SelectedItem = BLP_SalesSummary.OPTION_DAILY;
                 fDateOptions.SelectionChanged += DateOption_Changed;
                 fDateOptions.FontSize = 15;
@@ -124,7 +125,7 @@ namespace M3.Rendering.Ordering
             else
             {
                 ComboBox temp = new ComboBox();
-                temp.ItemsSource = new List<string>() { BLP_SalesSummary.OPTION_DAILY, BLP_SalesSummary.OPTION_MONTHLY };
+                temp.ItemsSource = new List<string>() { BLP_SalesSummary.OPTION_DAILY, BLP_SalesSummary.OPTION_MONTHLY, BLP_SalesSummary.OPTION_QUATERLY };
                 temp.SelectedItem = fDateOptions.SelectedItem;
                 temp.SelectionChanged += DateOption_Changed;
                 temp.FontSize = 15;
@@ -159,7 +160,7 @@ namespace M3.Rendering.Ordering
             DateNavigation.Add(new GridInfo() { Component = new TextBlock() });
 
             TextBlock targetDate = new TextBlock();
-            targetDate.Text = fDateOptions.SelectedItem.ToString() == BLP_SalesSummary.OPTION_DAILY ? fTargetDate.ToShortDateString() : fTargetDate.ToString("MMM - yyyy");
+            targetDate.Text = BLP_SalesSummary.GetOptionText(fDateOptions.SelectedItem.ToString(), fTargetDate);
             targetDate.FontSize = 20;
             targetDate.IsEnabled = false;
             targetDate.HorizontalAlignment = HorizontalAlignment.Center;
@@ -206,13 +207,16 @@ namespace M3.Rendering.Ordering
             Button saveCredit = new Button() { Content = "Save File", FontSize = 20 };
             saveCredit.Click += SaveFile_Click;
             GridInfo saveInfo = new GridInfo() { Component = saveCredit };
+            Button selectFile = new Button() { Content = "Select File", FontSize = 20 };
+            selectFile.Click += SelectFile_Click;
+            GridInfo selectFileGrid = new GridInfo() { Component = selectFile };
             Button detailsBTN = new Button() { Content = "Show Card Terminal Transactions", FontSize = 20 };
             detailsBTN.Click += Details_Click;
             GridInfo transaction = new GridInfo() { Component = detailsBTN, Width = 1.5 };
             Button summaryPrint = new Button() { Content = "Print", Background = new SolidColorBrush(Colors.Aquamarine) };
             summaryPrint.Click += SummaryPrint_Click;
             GridInfo printBtn = new GridInfo() { Component = summaryPrint };
-            summary.Children.Add(Gen_Grid.RenderGrid(new List<GridInfo>() { printBtn, saveInfo, transaction }));
+            summary.Children.Add(Gen_Grid.RenderGrid(new List<GridInfo>() { printBtn, saveInfo, selectFileGrid, transaction }));
 
 
             summary.Children.Add(Gen_Grid.GenEmptyRow(15));
@@ -434,11 +438,45 @@ namespace M3.Rendering.Ordering
                 PaymentLookup = paymentsLookup,
                 FeeLookup = transactionsLookup,
                 Start = fTargetDate,
-                End = fDateOptions.SelectedItem.ToString() == BLP_SalesSummary.OPTION_DAILY ? fTargetDate.AddDays(1) : fTargetDate.AddMonths(1)
+                End = BLP_SalesSummary.GetEndDate(fDateOptions.SelectedItem.ToString(), fTargetDate)
             };
 
             BLP_SaveSalesFile blProcess = new BLP_SaveSalesFile(info);
             blProcess.WriteSalesFile();
+        }
+
+        private void SelectFile_Click(object sender, RoutedEventArgs e)
+        {
+            OpenFileDialog dialog = new OpenFileDialog
+            {
+                Title = "Select a CSV file",
+                Filter = "CSV files (*.csv)|*.csv|All files (*.*)|*.*",
+                Multiselect = false
+            };
+
+            if (dialog.ShowDialog() == true)
+            {
+                string filePath = dialog.FileName;
+                //MessageBox.Show($"Selected file:\n{filePath}");
+                //string extension = System.IO.Path.GetExtension(filePath);
+                //string fileName = System.IO.Path.GetFileNameWithoutExtension(filePath) + "_Copy" + extension;
+                //string path = System.IO.Path.GetDirectoryName(filePath);
+
+                //string newFile = Path.Combine(path, fileName);
+                //using (FileStream fs = new FileStream(filePath, FileMode.Open, FileAccess.Read))
+                //{
+                //    fs.reali
+                //}
+                //using (StreamWriter streamWriter = new StreamWriter(newFile))
+                //{
+                //    foreach (var line in File.ReadLines(filePath))
+                //    {
+                //        string lineText = line.Trim();
+                //    }
+                //}
+                BLP_CloneCsvFile bLP_CloneCsvFile = new BLP_CloneCsvFile(filePath, fTargetDate, fDateOptions.SelectedItem.ToString());
+                bLP_CloneCsvFile.Save();
+            }
         }
 
 
@@ -494,9 +532,15 @@ namespace M3.Rendering.Ordering
                 {
                     fTargetDate = DateTime.Today;
                 }
-                else
+                else if (select == BLP_SalesSummary.OPTION_MONTHLY)
                 {
                     fTargetDate = new DateTime(DateTime.Today.Year, DateTime.Today.Month, 1);
+                }
+                else
+                {
+                    //Quaterly
+                    int quater = BLP_SalesSummary.GetQuater(DateTime.Today.Month);
+                    fTargetDate = BLP_SalesSummary.GetStartDateOfQuater(quater);
                 }
             }
             DoRender();
@@ -507,11 +551,33 @@ namespace M3.Rendering.Ordering
             Button btn = aSender as Button;
             if (btn.Content.ToString() == "<")
             {
-                fTargetDate = fDateOptions.SelectedItem.ToString() == BLP_SalesSummary.OPTION_DAILY ? fTargetDate.AddDays(-1) : fTargetDate.AddMonths(-1);
+                switch (fDateOptions.SelectedItem.ToString())
+                {
+                    case BLP_SalesSummary.OPTION_DAILY:
+                        fTargetDate = fTargetDate.AddDays(-1);
+                        break;
+                    case BLP_SalesSummary.OPTION_MONTHLY:
+                        fTargetDate = fTargetDate.AddMonths(-1);
+                        break;
+                    default:
+                        fTargetDate = fTargetDate.AddMonths(-3);
+                        break;
+                }
             }
             else
             {
-                fTargetDate = fDateOptions.SelectedItem.ToString() == BLP_SalesSummary.OPTION_DAILY ? fTargetDate.AddDays(1) : fTargetDate.AddMonths(1);
+                switch (fDateOptions.SelectedItem.ToString())
+                {
+                    case BLP_SalesSummary.OPTION_DAILY:
+                        fTargetDate = fTargetDate.AddDays(1);
+                        break;
+                    case BLP_SalesSummary.OPTION_MONTHLY:
+                        fTargetDate = fTargetDate.AddMonths(1);
+                        break;
+                    default:
+                        fTargetDate = fTargetDate.AddMonths(3);
+                        break;
+                }
             }
 
             DoRender();

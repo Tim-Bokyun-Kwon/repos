@@ -35,11 +35,11 @@ namespace M3.Rendering.Ordering
 
         private const string HD_DATE = "Date";
         private const string HD_TIME = "Time";
-        private const string HD_CATEGORY = "Category";
+        public const string HD_CATEGORY = "Category";
         private const string HD_SALES = "Sales";
         private const string HD_TAX = "Tax";
         private const string HD_TOTAL = "Total Amount";
-        private const string HD_TRANS_ID = "Transaction ID";
+        public const string HD_TRANS_ID = "Transaction ID";
         private const string HD_TRANS_FEE = "Transaction Fee";
         private const string HD_TRANS_TAX = "Tax on Fee";
 
@@ -91,6 +91,7 @@ namespace M3.Rendering.Ordering
         private void FillData()
         {
             int cashCount = 0;
+            int cardCount = 0;
             foreach (DAL_EN_OrderDetails order in fSalesInfo.OrderDetails)
             {
                 try
@@ -108,6 +109,13 @@ namespace M3.Rendering.Ordering
                                 if (cashCount++ % m_cashModuler != 0)
                                     continue;
                             }
+
+                            //if (payment.SOURCE_TYPE.Value == (int)Ref_Payment_Method.Card || payment.SOURCE_TYPE.Value == (int)Ref_Payment_Method.Debit)
+                            //{
+                            //    cardCount++;
+                            //    if (cardCount % 3 == 0)
+                            //        continue;
+                            //}
 
                             DataRow dr = fData.NewRow();
                             dr[HD_DATE] = payment.DATE.Value.ToString("MM/dd/yyyy");
@@ -164,6 +172,14 @@ namespace M3.Rendering.Ordering
                     ErrorLog.LogError(ex);
                 }
             }
+        }
+
+        public DataTable GenerateDataTable()
+        {
+            InitDataTable();
+            FillData();
+
+            return fData;
         }
 
         public void WriteSalesFile()

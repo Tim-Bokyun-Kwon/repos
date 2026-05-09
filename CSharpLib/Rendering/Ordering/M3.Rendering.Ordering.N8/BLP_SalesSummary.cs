@@ -12,6 +12,7 @@ namespace M3.Rendering.Ordering
     {
         public const string OPTION_DAILY = "Daily";
         public const string OPTION_MONTHLY = "Monthly";
+        public const string OPTION_QUATERLY = "Quaterly";
 
         private DateTime m_targetDate = DateTime.Today;
         private string m_subCode;
@@ -205,7 +206,7 @@ namespace M3.Rendering.Ordering
             List<DalEntity> payments = null;
             List<DalEntity> transactions = null;
             SalesControl control = new SalesControl(m_subCode);
-            DateTime targetDate = m_dateOptions == OPTION_DAILY ? m_targetDate.AddDays(1) : m_targetDate.AddMonths(1);
+            DateTime targetDate = GetEndDate(m_dateOptions, m_targetDate);
 
             var taskOrderDetails = new Thread(() =>
             {
@@ -383,6 +384,58 @@ namespace M3.Rendering.Ordering
                 {
                     result.AllItems.AddRange(orderItemsLookup[od.Key]);
                 }
+            }
+
+            return result;
+        }
+
+        public static int GetQuater(int targetMonth)
+        {
+            int quater = (targetMonth + 2) / 3;
+            return quater;
+        }
+
+        public static DateTime GetStartDateOfQuater(int quater)
+        {
+            int month = (quater - 1) * 3 + 1;
+            return new DateTime(DateTime.Today.Year, month, 1);
+        }
+
+        public static DateTime GetEndDate(string option, DateTime target)
+        {
+            DateTime endDate = DateTime.Now;
+            switch (option)
+            {
+                case BLP_SalesSummary.OPTION_DAILY:
+                    endDate = target.AddDays(1);
+                    break;
+                case BLP_SalesSummary.OPTION_MONTHLY:
+                    endDate = target.AddMonths(1);
+                    break;
+                default:
+                    endDate = target.AddMonths(3);
+                    break;
+            }
+
+            return endDate;
+        }
+
+        public static string GetOptionText(string option, DateTime targetDate)
+        {
+            string result = string.Empty;
+            switch (option)
+            {
+                case BLP_SalesSummary.OPTION_DAILY:
+                    result = targetDate.ToShortDateString();
+                    break;
+                case BLP_SalesSummary.OPTION_MONTHLY:
+                    result = targetDate.ToString("MMM - yyyy");
+                    break;
+                default:
+                    int quater = GetQuater(targetDate.Month);
+                    DateTime end = GetEndDate(BLP_SalesSummary.OPTION_QUATERLY, targetDate).AddDays(-1);
+                    result = $"Q{quater}({targetDate.ToString("MMM")} ~ {end.ToString("MMM")}, {targetDate.ToString("yyyy")})";
+                    break;
             }
 
             return result;

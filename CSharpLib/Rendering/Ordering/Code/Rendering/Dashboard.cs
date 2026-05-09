@@ -7,6 +7,7 @@ using M3.Devlivery.WebOnline;
 using M3.Ordering;
 using M3.Printing.Receipt;
 using M3.Rendering.Settings;
+using M3.Rendering.StoreCredit;
 using M3.Rendering.Tools;
 using System;
 using System.Collections.Generic;
@@ -393,10 +394,10 @@ namespace M3.Rendering.Ordering
                 }
             }
 
-            //StoreCreditPanel scPnl = new StoreCreditPanel(fMainWindow, level, Dashborad_Click);
-            //Grid scGrid = scPnl.Render();
+            StoreCreditPanel scPnl = new StoreCreditPanel(fMainWindow, level, Dashborad_Click);
+            Grid scGrid = scPnl.Render();
 
-            //fMainWindow.Content = scGrid;
+            fMainWindow.Content = scGrid;
         }
 
         private void OpenMenu(object sender, RoutedEventArgs e)
